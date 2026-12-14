@@ -6,7 +6,7 @@ import { usePathname } from "next/navigation";
 
 const SOCIAL_LINKS = [
   {
-    href: "https://www.instagram.com/sexyit_season2/",
+    href: "https://www.instagram.com/bcube_ajou",
     icon: "/insta_logo.svg",
     alt: "Instagram",
   },
